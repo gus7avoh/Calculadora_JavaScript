@@ -31,7 +31,6 @@ function limparVisorCompleto() {
 }
 
 function limparElemento() {
-    //todo elemento do visor deve ser adicionado a um array e esse array vai ser a minha pilha.
     pilha.pop();
     visorCampo.value = '';
     pilha.forEach(element => {
